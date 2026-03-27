@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="DDT.ReadFromExcel"/>
+      <class name="Task.Task3"/>
+      <class name="Task.Task2"/>
+      <class name="Task.Task1"/>
+      <class name="Task.Task6"/>
+      <class name="DDT.DataProviderAndDDT"/>
+      <class name="Task.Task5"/>
+      <class name="Task.Task4"/>
+      <class name="DDT.DifferentData"/>
+      <class name="TestNgFeatures.CrossBrowserTesting"/>
+      <class name="DDT.DataProviderAndDDTDynamic"/>
+      <class name="DDT.Task2"/>
+      <class name="TestNgFeatures.TestCase1"/>
+      <class name="DDT.Task1"/>
+      <class name="DDT.RealTimeProperties"/>
+      <class name="DDT.ReadProperties"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

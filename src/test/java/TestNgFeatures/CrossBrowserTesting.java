@@ -1,0 +1,31 @@
+package TestNgFeatures;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.annotations.Test;
+
+public class CrossBrowserTesting {
+	
+	public static WebDriver driver = null;
+	@Test
+	 public void main() {
+		 String browser = "chrome";
+		 if(browser.equals("chrome")) {
+			 driver= new ChromeDriver();
+			 
+		 }
+		 else if(browser.equals("edge")) {
+			 driver= new EdgeDriver();
+			 
+		 }
+		 else if(browser.equals("firefox")) {
+			 driver= new FirefoxDriver(); 
+		 }
+		 driver.manage().window().maximize();
+		 driver.get("https://demowebshop.tricentis.com/");
+	 }
+	
+
+}
